@@ -1,12 +1,6 @@
-import type { Metadata } from "next";
-import { AboutPage } from "@/sections/about-page/about-page";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "Sobre | Portfolio de Joao Barbosa",
-  description:
-    "Conheca a trajetoria profissional, formacao e estudos de Joao Barbosa como desenvolvedor fullstack.",
-};
-
+// Redirecionamento permanente da rota legada /about para /sobre
 export default function Page() {
-  return <AboutPage />;
+    redirect("/sobre");
 }

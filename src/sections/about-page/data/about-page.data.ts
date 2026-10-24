@@ -5,113 +5,113 @@ import type {
 } from "@/sections/about-page/types/about-page.type";
 
 export const aboutIntro = {
-  eyebrow: "Trajetoria profissional",
-  title: "Uma carreira construida entre produto, suporte, arquitetura e sistemas reais",
+  eyebrow: "Trajetória profissional",
+  title: "Uma carreira construída entre produto, suporte, arquitetura e sistemas reais",
   description:
-    "Comecei na tecnologia atuando perto do negocio, do e-commerce e do suporte. Essa base me ajudou a evoluir para desenvolvimento backend, frontend, sustentacao de sistemas criticos e hoje para solucoes com foco em arquitetura, escalabilidade e qualidade de codigo.",
+    "Comecei na tecnologia atuando perto do negócio, do e-commerce e do suporte. Essa base me ajudou a evoluir para desenvolvimento backend, frontend, sustentação de sistemas críticos e hoje para soluções com foco em arquitetura, escalabilidade e qualidade de código.",
 };
 
 export const careerMoments: CareerMoment[] = [
   {
     company: "Fanstore | Branded Gifts as a Service",
-    role: "Assistente de tecnologia",
-    period: "ago de 2022 - ago de 2023",
-    location: "Sao Paulo, SP",
+    role: "Assistente de Tecnologia",
+    period: "ago. de 2022 — ago. de 2023",
+    location: "São Paulo, SP",
     mode: "Remoto",
     summary:
-      "Inicio da carreira em tecnologia, atuando entre TI, marketing, e-commerce e desenvolvimento web. A experiencia trouxe uma visao pratica sobre operacao, suporte, integracoes e entrega de interfaces para clientes.",
+      "Início da carreira em tecnologia, atuando entre TI, marketing, e-commerce e desenvolvimento web. A experiência trouxe uma visão prática sobre operação, suporte, integrações e entrega de interfaces para clientes.",
     highlights: [
-      "Desenvolvimento e manutencao de plataformas de e-commerce em WordPress com JavaScript, HTML5 e CSS.",
-      "Atualizacao de produtos, personalizacao de paginas, criacao de layouts e suporte a demandas de marketing e tecnologia.",
-      "Contato com empresas parceiras para integracoes de servicos, incluindo fluxos ligados a ERP.",
-      "Monitoramento, correcao de falhas, testes, revisao de codigo e documentacao tecnica.",
-      "Uso de Jira, Google Analytics, Search Console, Hotjar e Mautic para analise e melhoria de resultados.",
-      "Participacao em projetos para clientes como Ambev, BMW e Itau.",
-      "Criacao de formulario com logica automatica de expiracao, reduzindo etapas manuais no processo de aprovacao.",
+      "Desenvolvimento e manutenção de plataformas de e-commerce em WordPress com JavaScript, HTML5 e CSS.",
+      "Atualização de produtos, personalização de páginas, criação de layouts e suporte a demandas de marketing e tecnologia.",
+      "Contato com empresas parceiras para integrações de serviços, incluindo fluxos ligados a ERP.",
+      "Monitoramento, correção de falhas, testes, revisão de código e documentação técnica.",
+      "Uso de Jira, Google Analytics, Search Console, Hotjar e Mautic para análise e melhoria de resultados.",
+      "Participação em projetos para clientes como Ambev, BMW e Itaú.",
+      "Criação de formulário com lógica automática de expiração, reduzindo etapas manuais no processo de aprovação.",
     ],
     stack: ["JavaScript", "WordPress", "HTML5", "CSS", "ERP", "Jira"],
   },
   {
-    company: "ANGULO SISTEMAS",
+    company: "Angulo Sistemas",
     role: "Desenvolvedor Java",
-    period: "set de 2023 - mai de 2025",
+    period: "set. de 2023 — mai. de 2025",
     location: "Ferraz de Vasconcelos, SP",
-    mode: "No local",
+    mode: "Presencial",
     summary:
-      "Atuacao no desenvolvimento de sistemas internos, ERP e plataforma de suporte tecnico para clientes externos, integrando frontend moderno com backend Java e Spring Boot.",
+      "Atuação no desenvolvimento de sistemas internos, ERP e plataforma de suporte técnico para clientes externos, integrando frontend moderno com backend Java e Spring Boot.",
     highlights: [
-      "Construcao de modulos para abertura e gestao de chamados tecnicos.",
+      "Construção de módulos para abertura e gestão de chamados técnicos.",
       "Desenvolvimento de funcionalidades para cadastro e gerenciamento de colaboradores, eventos, agendamentos, contabilidade e servidores.",
-      "Integracao com APIs externas, incluindo Dropbox, para automatizacao de processos.",
-      "Implementacao de comunicacao em tempo real com WebSocket.",
+      "Integração com APIs externas, incluindo Dropbox, para automação de processos.",
+      "Implementação de comunicação em tempo real com WebSocket.",
       "Uso de Context API e useReducer para gerenciamento de estado no frontend.",
       "Arquitetura em camadas com Controller, Service, Repository e DAO, integrada por APIs RESTful.",
     ],
-    stack: ["Java 17", "Java 21", "Spring Boot", "React", "Next.js", "TypeScript", "Tailwind", "WebSocket"],
+    stack: ["Java 17", "Java 21", "Spring Boot", "React", "Next.js", "TypeScript", "Tailwind CSS", "WebSocket"],
   },
   {
     company: "Metasix Tecnologia",
-    role: "Desenvolvedor de sistemas",
-    period: "jun de 2025 - dez de 2025",
-    location: "Sao Paulo, SP",
-    mode: "Hibrido",
+    role: "Desenvolvedor de Sistemas",
+    period: "jun. de 2025 — dez. de 2025",
+    location: "São Paulo, SP",
+    mode: "Híbrido",
     summary:
-      "Atuacao na equipe de Sustentacao, mantendo e evoluindo sistemas legados em ambiente critico, com foco em estabilidade, continuidade dos servicos e melhoria de funcionalidades.",
+      "Atuação na equipe de Sustentação, mantendo e evoluindo sistemas legados em ambiente crítico, com foco em estabilidade, continuidade dos serviços e melhoria de funcionalidades.",
     highlights: [
-      "Correcao, manutencao e evolucao de sistemas com Java EE 8, Spring, WildFly 10, Angular e Ember.js.",
-      "Resolucao de incidentes em producao, acompanhando chamados e ciclo de correcao via Jira.",
-      "Evolucao de aplicacoes Java e JavaScript com foco em disponibilidade e qualidade operacional.",
-      "Integracao e suporte a sistemas baseados em mensageria com RabbitMQ e ActiveMQ.",
-      "Atuacao com Elasticsearch para busca e analise de dados.",
+      "Correção, manutenção e evolução de sistemas com Java EE 8, Spring, WildFly 10, Angular e Ember.js.",
+      "Resolução de incidentes em produção, acompanhando chamados e ciclo de correção via Jira.",
+      "Evolução de aplicações Java e JavaScript com foco em disponibilidade e qualidade operacional.",
+      "Integração e suporte a sistemas baseados em mensageria com RabbitMQ e ActiveMQ.",
+      "Atuação com Elasticsearch para busca e análise de dados.",
     ],
     stack: ["Java EE 8", "Spring", "WildFly 10", "Angular", "Ember.js", "RabbitMQ", "ActiveMQ", "Elasticsearch"],
   },
   {
-    company: "D.Andrade - Assessoria em Precatorios",
+    company: "D.Andrade — Assessoria em Precatórios",
     role: "Desenvolvedor de Software Pleno",
-    period: "jan de 2026 - o momento",
-    location: "Sao Paulo, SP",
-    mode: "No local",
+    period: "jan. de 2026 — presente",
+    location: "São Paulo, SP",
+    mode: "Presencial",
     summary:
-      "Atuacao atual em sistemas do dominio juridico, com foco em C# .NET, arquitetura orientada a servicos, mensageria e boas praticas para evolucao sustentavel de produto.",
+      "Atuação atual em sistemas do domínio jurídico, com foco em C# .NET, arquitetura orientada a serviços, mensageria e boas práticas para evolução sustentável de produto.",
     highlights: [
-      "Desenvolvimento de sistemas com C# e .NET aplicando codigo limpo, DDD e arquitetura orientada a servicos.",
-      "Uso de mensageria no Azure para comunicacao entre servicos e automacao de processos.",
-      "Aplicacao de Kubernetes para orquestracao de aplicacoes.",
-      "Uso de Dapper para acesso performatico ao SQL Server.",
-      "Implementacao de testes unitarios, testes de integracao e automacoes para ganho de eficiencia operacional.",
+      "Desenvolvimento de sistemas com C# e .NET aplicando código limpo, DDD e arquitetura orientada a serviços.",
+      "Uso de mensageria no Azure para comunicação entre serviços e automação de processos.",
+      "Aplicação de Kubernetes para orquestração de aplicações.",
+      "Uso de Dapper para acesso performático ao SQL Server.",
+      "Implementação de testes unitários, testes de integração e automações para ganho de eficiência operacional.",
     ],
     stack: ["C#", ".NET", "DDD", "Azure", "Mensageria", "Kubernetes", "Dapper", "SQL Server"],
   },
 ];
 
 export const educationMoment: EducationMoment = {
-  institution: "UNINTER Centro Universitario Internacional",
-  course: "Analise e Desenvolvimento de Sistemas",
-  period: "fev de 2022 - jun de 2024",
+  institution: "UNINTER — Centro Universitário Internacional",
+  course: "Análise e Desenvolvimento de Sistemas",
+  period: "fev. de 2022 — jun. de 2024",
   description:
-    "Formacao superior com base em desenvolvimento de software, programacao, documentacao tecnica e fundamentos para construcao de sistemas.",
+    "Formação superior com base em desenvolvimento de software, programação, documentação técnica e fundamentos para construção de sistemas.",
 };
 
 export const studyFocusItems: StudyFocus[] = [
   {
-    title: "Arquitetura e boas praticas",
+    title: "Arquitetura e boas práticas",
     description:
-      "Estudo continuo de DDD, codigo limpo, arquitetura em camadas, servicos distribuidos e decisoes tecnicas que mantem sistemas evolutivos.",
+      "Estudo contínuo de DDD, código limpo, arquitetura em camadas, serviços distribuídos e decisões técnicas que mantêm sistemas evolutivos.",
   },
   {
-    title: "Backend e integracoes",
+    title: "Backend e integrações",
     description:
-      "Aprofundamento em Java, Spring, C# .NET, mensageria, APIs REST, persistencia e comunicacao entre sistemas.",
+      "Aprofundamento em Java, Spring, C# .NET, mensageria, APIs REST, persistência e comunicação entre sistemas.",
   },
   {
     title: "Frontend com produto",
     description:
-      "Evolucao em React, Next.js, TypeScript, interfaces responsivas e experiencia do usuario aplicada a sistemas reais.",
+      "Evolução em React, Next.js, TypeScript, interfaces responsivas e experiência do usuário aplicada a sistemas reais.",
   },
   {
     title: "Aprendizado constante",
     description:
-      "Cursos, documentacoes, conteudos tecnicos, estudos por conta propria e pratica continua para acompanhar tecnologias e conceitos mais complexos.",
+      "Cursos, documentações, conteúdos técnicos, estudos independentes e prática contínua para acompanhar tecnologias e conceitos complexos.",
   },
 ];

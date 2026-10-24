@@ -27,15 +27,15 @@ export function Button({
   ...props
 }: ButtonProps) {
   const baseStyles =
-    "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50";
+    "inline-flex items-center justify-center gap-2 rounded-lg font-medium outline-none focus:ring-2 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 will-change-transform transition-[transform,box-shadow,background-color,border-color,color,opacity] duration-200 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.99]";
 
   const variants = {
     primary:
-      "bg-primary text-primary-foreground hover:opacity-90 focus:ring-primary",
+      "bg-primary text-primary-foreground hover:opacity-95 hover:shadow-md focus:ring-primary",
     secondary:
-      "bg-secondary text-secondary-foreground hover:bg-secondary/80 focus:ring-secondary",
+      "bg-secondary text-secondary-foreground hover:bg-secondary/80 hover:shadow-sm focus:ring-secondary",
     outline:
-      "border-2 border-border text-foreground hover:bg-accent focus:ring-accent",
+      "border-2 border-border text-foreground hover:bg-accent hover:shadow-sm focus:ring-accent",
     ghost: "text-foreground hover:bg-accent/50 focus:ring-accent",
   };
 

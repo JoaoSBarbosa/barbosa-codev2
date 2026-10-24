@@ -23,7 +23,7 @@ export function IconBadge<T extends ElementType = "div">({
     return (
         <Component
             className={cn(
-                "flex h-10 w-10 items-center justify-center rounded-full bg-muted transition-colors hover:bg-accent",
+                "flex h-10 w-10 items-center justify-center rounded-full bg-muted will-change-transform transition-[transform,box-shadow,background-color,border-color,color,opacity] duration-200 ease-out hover:bg-accent hover:-translate-y-0.5 hover:shadow-sm active:translate-y-0 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/35 focus-visible:ring-offset-2 focus-visible:ring-offset-background",
                 className
             )}
             {...props}

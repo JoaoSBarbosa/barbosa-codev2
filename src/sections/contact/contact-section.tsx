@@ -1,7 +1,7 @@
 import { type LucideIcon, Mail } from "lucide-react";
 import { Section } from "../../shared/layout/section/Section";
-import {socialLinks} from "@/sections/contact/data/social-links.data";
-import {GithubIcon, LinkedinIcon} from "@/shared/components/icons/brand-icons";
+import { socialLinks } from "@/sections/contact/data/social-links.data";
+import { GithubIcon, LinkedinIcon } from "@/shared/components/icons/brand-icons";
 import { ContactForm } from "@/sections/contact/components/contact-form";
 import { ContactLinkCard } from "@/sections/contact/components/contact-link-card";
 
@@ -15,20 +15,22 @@ export function ContactSection() {
     return (
         <Section id="contato" tone="dark">
             <div className="mx-auto max-w-5xl">
-                <div className="mx-auto max-w-3xl text-center">
-                    <span className="mb-4 inline-flex rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
+                {/* Cabeçalho da seção */}
+                <div className="mb-12 text-center">
+                    <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-primary">
                         Contato
-                    </span>
-                    <h2 className="text-3xl font-bold leading-tight md:text-4xl">
-                        Vamos conversar sobre oportunidades profissionais
+                    </p>
+                    <h2 className="mb-4 text-3xl font-bold leading-tight md:text-4xl">
+                        Vamos conversar sobre oportunidades
                     </h2>
-                    <p className="mt-5 text-lg text-muted-foreground">
-                        Estou aberto a conversar sobre vagas, posições em times de tecnologia
-                        e oportunidades alinhadas à minha experiência como desenvolvedor fullstack.
+                    <p className="mx-auto max-w-xl text-base text-muted-foreground">
+                        Estou aberto a vagas, processos seletivos e oportunidades alinhadas
+                        à minha experiência como desenvolvedor fullstack.
                     </p>
                 </div>
 
-                <div className="mt-10 grid gap-4 md:grid-cols-3">
+                {/* Links de contato */}
+                <div className="mb-8 grid gap-4 sm:grid-cols-3">
                     {socialLinks.map((item) => {
                         const Icon = contactIcons[item.label];
 
@@ -44,9 +46,8 @@ export function ContactSection() {
                     })}
                 </div>
 
-                <div className="mt-6">
-                    <ContactForm/>
-                </div>
+                {/* Formulário */}
+                <ContactForm />
             </div>
         </Section>
     );

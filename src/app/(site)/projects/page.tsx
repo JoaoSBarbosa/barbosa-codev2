@@ -1,12 +1,6 @@
-import type { Metadata } from "next";
-import { ProjectsPage } from "@/sections/projects-page/projects-page";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "Projetos | Portfolio de Joao Barbosa",
-  description:
-    "Projetos, estudos e solucoes desenvolvidas por Joao Barbosa com frontend, backend e arquitetura de software.",
-};
-
+// Redirecionamento permanente da rota legada /projects para /projetos
 export default function Page() {
-  return <ProjectsPage />;
+    redirect("/projetos");
 }

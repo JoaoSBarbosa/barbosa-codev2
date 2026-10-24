@@ -27,7 +27,7 @@ export function ExperienceCard({
       } flex-row`}
     >
       <div className="flex-1 md:max-w-[calc(50%-2rem)]">
-        <div className="rounded-lg border border-border bg-card p-6 transition-shadow duration-200 hover:shadow-lg">
+        <div className="rounded-lg border border-border bg-card p-6 will-change-transform transition-[transform,box-shadow] duration-200 ease-out hover:-translate-y-1 hover:shadow-lg">
           <div className="flex items-start gap-3 mb-3">
             <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
               <Briefcase className="w-5 h-5 text-primary" />
