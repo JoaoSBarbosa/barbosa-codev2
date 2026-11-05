@@ -1,12 +1,5 @@
-import type { Metadata } from "next";
-import { AboutPage } from "@/sections/about-page/about-page";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-    title: "Sobre | Portfólio de João Barbosa",
-    description:
-        "Conheça a trajetória profissional, formação e estudos de João Barbosa como desenvolvedor fullstack.",
-};
-
-export default function Page() {
-    return <AboutPage />;
+export default function SobrePage() {
+  redirect("/#sobre");
 }

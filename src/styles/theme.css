@@ -1,232 +1,67 @@
 :root {
-  --font-size: 16px;
+  /* Default: Dark Theme (Preto Profundo + Roxo Elétrico) */
+  --ink: #f5f2fa;
+  --ink-secondary: #c7bed9;
+  --ink-muted: #958ba8;
+  --paper: #09070f;
+  --paper-elevated: #130d22;
+  --white: #faf7fd;
 
-  /* Cores base — tema claro */
-  --background: #f8f7ff;
-  --foreground: #0d0d14;
-  --card: #ffffff;
-  --card-foreground: #0d0d14;
-  --popover: #ffffff;
-  --popover-foreground: #0d0d14;
+  /* Roxo / Purple Signature Palette */
+  --signal: #a855f7;          /* Electric Violet Accent */
+  --signal-hover: #c084fc;    /* Lighter hover */
+  --signal-dark: #7c3aed;     /* Rich Royal Purple */
+  --signal-bg: rgba(168, 85, 247, 0.12);
+  --signal-contrast: #09070f; /* High contrast text on signal */
 
-  /* Indigo-violeta elegante */
-  --primary: #4f35d2;
-  --primary-foreground: #ffffff;
+  --field: #140d24;           /* Skills card background - deep slate violet */
+  --field-text: #f5f2fa;
+  --field-eyebrow: #b3a4cb;
 
-  --secondary: #ede9fd;
-  --secondary-foreground: #1a0f4f;
+  --alloy: #958ba8;           /* Muted label tone */
+  --line: rgba(168, 85, 247, 0.2);
+  --line-subtle: rgba(255, 255, 255, 0.08);
 
-  --muted: #eeedf6;
-  --muted-foreground: #6c6980;
+  --section-dark-bg: #050308;
+  --section-dark-line: rgba(168, 85, 247, 0.2);
 
-  --accent: #ede9fd;
-  --accent-foreground: #4f35d2;
+  --section-signal-bg: #7c3aed;
+  --section-signal-ink: #ffffff;
+  --section-signal-paper: #09070f;
 
-  --destructive: #c9253a;
-  --destructive-foreground: #ffffff;
-
-  --border: rgba(79, 53, 210, 0.12);
-  --input: transparent;
-  --input-background: #f1f0fa;
-  --switch-background: #c9c7d8;
-  --ring: #4f35d2;
-
-  /* Gráficos */
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-
-  --radius: 0.75rem;
-
-  /* Sidebar */
-  --sidebar: #f4f3fc;
-  --sidebar-foreground: #0d0d14;
-  --sidebar-primary: #4f35d2;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #ede9fd;
-  --sidebar-accent-foreground: #0d0d14;
-  --sidebar-border: rgba(79, 53, 210, 0.12);
-  --sidebar-ring: #4f35d2;
-
-  /* Bandas de seção — tema claro */
-  --band-dark-background: #0c0a18;
-  --band-dark-foreground: #f0eeff;
-  --band-dark-muted: rgba(160, 140, 255, 0.08);
-  --band-dark-muted-foreground: rgba(240, 238, 255, 0.72);
-  --band-dark-border: rgba(160, 140, 255, 0.14);
-  --band-dark-card: rgba(255, 255, 255, 0.04);
-  --band-dark-card-foreground: #f0eeff;
-  --band-dark-primary: #a99bff;
-  --band-dark-primary-foreground: #0c0a18;
-  --band-dark-accent: rgba(160, 140, 255, 0.10);
-  --band-dark-accent-foreground: #f0eeff;
-
-  --band-light-background: #f8f7ff;
-  --band-light-foreground: #0d0d14;
-  --band-light-muted: #eeedf6;
-  --band-light-muted-foreground: #6c6980;
-  --band-light-border: rgba(79, 53, 210, 0.12);
-  --band-light-card: #ffffff;
-  --band-light-card-foreground: #0d0d14;
-  --band-light-primary: #4f35d2;
-  --band-light-primary-foreground: #ffffff;
-  --band-light-accent: #ede9fd;
-  --band-light-accent-foreground: #4f35d2;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', 'JetBrains Mono', monospace;
 }
 
-.dark {
-  --background: #0c0a18;
-  --foreground: #f0eeff;
-  --card: #13111f;
-  --card-foreground: #f0eeff;
-  --popover: #13111f;
-  --popover-foreground: #f0eeff;
+html.light {
+  /* Light Theme (Papel Claro + Preto Profundo + Roxo Real) */
+  --ink: #0e0818;
+  --ink-secondary: #473c57;
+  --ink-muted: #6e6282;
+  --paper: #faf8fd;
+  --paper-elevated: #ffffff;
+  --white: #ffffff;
 
-  --primary: #9b89ff;
-  --primary-foreground: #0c0a18;
+  /* Roxo / Purple Signature Palette */
+  --signal: #7c3aed;          /* Deep Royal Purple (WCAG AAA contrast) */
+  --signal-hover: #6d28d9;
+  --signal-dark: #5b21b6;
+  --signal-bg: rgba(124, 58, 237, 0.08);
+  --signal-contrast: #ffffff;
 
-  --secondary: #1c1830;
-  --secondary-foreground: #f0eeff;
+  --field: #f0e8f8;           /* Soft lilac paper for skills */
+  --field-text: #0e0818;
+  --field-eyebrow: #65567d;
 
-  --muted: #1c1830;
-  --muted-foreground: rgba(240, 238, 255, 0.60);
+  --alloy: #75688a;
+  --line: #ded3e8;
+  --line-subtle: #ede6f4;
 
-  --accent: #231e3d;
-  --accent-foreground: #c0b4ff;
+  --section-dark-bg: #0e0818; /* Bold dark contrasting band for trajectory */
+  --section-dark-line: #2d223f;
 
-  --destructive: #e0304a;
-  --destructive-foreground: #fff0f2;
-
-  --border: rgba(160, 140, 255, 0.14);
-  --input: rgba(160, 140, 255, 0.10);
-  --ring: #9b89ff;
-
-  --sidebar: #100e1c;
-  --sidebar-foreground: #f0eeff;
-  --sidebar-primary: #9b89ff;
-  --sidebar-primary-foreground: #0c0a18;
-  --sidebar-accent: #1c1830;
-  --sidebar-accent-foreground: #f0eeff;
-  --sidebar-border: rgba(160, 140, 255, 0.14);
-  --sidebar-ring: #9b89ff;
-
-  /* Bandas de seção — tema escuro */
-  --band-dark-background: #07060f;
-  --band-dark-foreground: #f0eeff;
-  --band-dark-muted: rgba(160, 140, 255, 0.08);
-  --band-dark-muted-foreground: rgba(240, 238, 255, 0.72);
-  --band-dark-border: rgba(160, 140, 255, 0.10);
-  --band-dark-card: #0e0c1a;
-  --band-dark-card-foreground: #f0eeff;
-  --band-dark-primary: #a99bff;
-  --band-dark-primary-foreground: #07060f;
-  --band-dark-accent: rgba(160, 140, 255, 0.10);
-  --band-dark-accent-foreground: #f0eeff;
-
-  --band-light-background: #13111f;
-  --band-light-foreground: #f0eeff;
-  --band-light-muted: #1c1830;
-  --band-light-muted-foreground: rgba(240, 238, 255, 0.60);
-  --band-light-border: rgba(160, 140, 255, 0.12);
-  --band-light-card: #13111f;
-  --band-light-card-foreground: #f0eeff;
-  --band-light-primary: #9b89ff;
-  --band-light-primary-foreground: #0c0a18;
-  --band-light-accent: #231e3d;
-  --band-light-accent-foreground: #c0b4ff;
-}
-
-* {
-  border-color: var(--border);
-  outline-color: var(--ring);
-}
-
-/* Bandas de seção — sobrescrevem a paleta localmente sem quebrar o toggle de tema */
-.section-band-dark {
-  --background: var(--band-dark-background);
-  --foreground: var(--band-dark-foreground);
-  --muted: var(--band-dark-muted);
-  --muted-foreground: var(--band-dark-muted-foreground);
-  --border: var(--band-dark-border);
-  --card: var(--band-dark-card);
-  --card-foreground: var(--band-dark-card-foreground);
-  --primary: var(--band-dark-primary);
-  --primary-foreground: var(--band-dark-primary-foreground);
-  --accent: var(--band-dark-accent);
-  --accent-foreground: var(--band-dark-accent-foreground);
-  --ring: var(--band-dark-primary);
-}
-
-.section-band-light {
-  --background: var(--band-light-background);
-  --foreground: var(--band-light-foreground);
-  --muted: var(--band-light-muted);
-  --muted-foreground: var(--band-light-muted-foreground);
-  --border: var(--band-light-border);
-  --card: var(--band-light-card);
-  --card-foreground: var(--band-light-card-foreground);
-  --primary: var(--band-light-primary);
-  --primary-foreground: var(--band-light-primary-foreground);
-  --accent: var(--band-light-accent);
-  --accent-foreground: var(--band-light-accent-foreground);
-  --ring: var(--band-light-primary);
-}
-
-body {
-  @apply bg-background text-foreground;
-  font-family: "Inter", "Outfit", sans-serif;
-}
-
-html {
-  font-size: var(--font-size);
-  scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
-h1 {
-  font-weight: 700;
-  line-height: 1.18;
-  letter-spacing: -0.02em;
-}
-
-h2 {
-  font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: -0.015em;
-}
-
-h3 {
-  font-weight: 600;
-  line-height: 1.35;
-}
-
-h4 {
-  font-size: var(--text-base);
-  font-weight: 600;
-  line-height: 1.5;
-}
-
-label {
-  font-size: var(--text-base);
-  font-weight: 500;
-  line-height: 1.5;
-}
-
-button {
-  font-size: var(--text-base);
-  font-weight: 500;
-  line-height: 1.5;
-}
-
-input {
-  font-size: var(--text-base);
-  font-weight: 400;
-  line-height: 1.5;
+  --section-signal-bg: #7c3aed;
+  --section-signal-ink: #ffffff;
+  --section-signal-paper: #faf8fd;
 }

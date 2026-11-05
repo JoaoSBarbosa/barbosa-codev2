@@ -1,13 +1,5 @@
-import {Navigation} from "@/shared/layout/header/Navigation";
-import {SiteFooter} from "@/shared/layout/footer/SiteFooter";
-import {PageTransition} from "@/shared/components/PageTransition";
+import React from "react";
 
-export default function SiteLa({children}: Readonly<{ children: React.ReactNode }>) {
-    return (
-        <div>
-            <Navigation/>
-            <PageTransition>{children}</PageTransition>
-            <SiteFooter/>
-        </div>
-    )
+export default function SiteLayout({ children }: { children: React.ReactNode }) {
+  return <>{children}</>;
 }
