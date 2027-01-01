@@ -1,6 +1,7 @@
 import React from "react";
 import { socialLinks } from "@/data/social.data";
 import { ContactChannel } from "./ContactChannel";
+import { ContactForm } from "./ContactForm";
 
 export function ContactSection() {
   return (
@@ -21,16 +22,20 @@ export function ContactSection() {
       </h2>
 
       <p className="contact-copy reveal">
-        Para oportunidades técnicas, posições plenas/sênior ou conversas sobre
-        arquitetura e produto, escolha o canal mais conveniente.
+        Envie uma mensagem direta pelo formulário abaixo ou conecte-se pelo
+        LinkedIn e GitHub. Seu contato chega direto para mim, sem expor meu
+        e-mail a spam.
       </p>
 
-      <div className="contact-links">
-        {socialLinks.map((channel) => (
-          <ContactChannel key={channel.label} channel={channel} />
-        ))}
+      <div className="contact-grid">
+        <ContactForm />
+
+        <div className="contact-links">
+          {socialLinks.map((channel) => (
+            <ContactChannel key={channel.label} channel={channel} />
+          ))}
+        </div>
       </div>
     </section>
   );
 }
-

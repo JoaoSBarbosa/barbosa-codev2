@@ -11,7 +11,6 @@ export const siteConfig = {
   author: {
     name: "João Barbosa",
     role: "Desenvolvedor Full Stack Pleno",
-    email: "dev.joaobarbosa@gmail.com",
     location: "São Paulo, SP — Brasil",
     github: "https://github.com/JoaoSBarbosa",
     linkedin: "https://www.linkedin.com/in/devjbarbosa/",
@@ -49,7 +48,6 @@ export function generatePersonJsonLd() {
     jobTitle: siteConfig.author.role,
     url: siteConfig.url,
     image: siteConfig.ogImage,
-    email: siteConfig.author.email,
     address: {
       "@type": "PostalAddress",
       addressLocality: "São Paulo",

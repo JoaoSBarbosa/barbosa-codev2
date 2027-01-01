@@ -18,7 +18,7 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
       aria-hidden={!isOpen}
     >
       <div className="mobile-menu-header">
-        <p>Navegação / 2026</p>
+        <p>Navegação / {new Date().getFullYear()}</p>
       </div>
 
       <nav aria-label="Navegação móvel">
@@ -37,10 +37,11 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
 
       <div className="mobile-menu-footer">
         <a
-          href="mailto:dev.joaobarbosa@gmail.com"
+          href="#contato"
+          onClick={onClose}
           tabIndex={isOpen ? 0 : -1}
         >
-          dev.joaobarbosa@gmail.com <ArrowUpRight />
+          Enviar mensagem <ArrowUpRight />
         </a>
         <span>São Paulo · Brasil</span>
       </div>
