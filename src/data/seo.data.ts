@@ -5,7 +5,7 @@ export const siteConfig = {
   description:
     "Portfólio de João Barbosa, desenvolvedor Full Stack com mais de 4 anos de experiência construindo sistemas corporativos, microsserviços resilientes em Java e C# .NET e interfaces web modernas de alta performance com React e Next.js.",
   url: "https://barbosacode.com.br",
-  ogImage: "https://barbosacode.com.br/assets/img/barbosa-cover-2.webp",
+  ogImage: "https://barbosacode.com.br/assets/img/og-image.png",
   author: {
     name: "João Barbosa",
     role: "Desenvolvedor Full Stack Pleno",

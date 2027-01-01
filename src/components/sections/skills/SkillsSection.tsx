@@ -13,6 +13,7 @@ export function SkillsSection() {
       <SectionIntro
         index="04"
         eyebrow="Campo de atuação"
+        headingId="skills-title"
         title={
           <>
             Tecnologias organizadas
@@ -22,7 +23,7 @@ export function SkillsSection() {
         }
       />
 
-      <div className="skills-grid" id="skills-title">
+      <div className="skills-grid">
         {skills.map((group) => (
           <SkillGroup key={group.title} group={group} />
         ))}

@@ -7,7 +7,6 @@ import "@/styles/index.css";
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-sans",
-  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
 
@@ -84,7 +83,11 @@ export const metadata: Metadata = {
     creator: "@JoaoSBarbosa",
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/assets/img/logo.svg", type: "image/svg+xml" },
+    ],
+    apple: "/assets/img/barbosa-cover-1.png",
   },
 };
 

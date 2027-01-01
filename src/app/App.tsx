@@ -5,6 +5,7 @@ import { navItems } from "@/data/navigation.data";
 import { useScrollSpy } from "@/hooks/use-scroll-spy";
 import { useIntersectionReveal } from "@/hooks/use-intersection-reveal";
 import { SkipLink } from "@/components/common/SkipLink";
+import { VisitTracker } from "@/components/common/VisitTracker";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/hero/HeroSection";
@@ -22,6 +23,7 @@ export default function App() {
 
   return (
     <>
+      <VisitTracker />
       <SkipLink />
       <Header navItems={navItems} activeSection={activeSection} />
 

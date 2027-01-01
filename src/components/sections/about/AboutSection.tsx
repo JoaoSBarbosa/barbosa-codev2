@@ -8,6 +8,7 @@ export function AboutSection() {
       <SectionIntro
         index="01"
         eyebrow="Como trabalho"
+        headingId="about-title"
         title={
           <>
             Do problema real
@@ -18,7 +19,7 @@ export function AboutSection() {
       />
 
       <div className="about-grid">
-        <p className="about-lead reveal" id="about-title">
+        <p className="about-lead reveal">
           Sou Desenvolvedor Full Stack Pleno com mais de quatro anos
           construindo aplicações web e sistemas corporativos.
         </p>

@@ -21,6 +21,7 @@ export function ExperienceSection() {
       <SectionIntro
         index="02"
         eyebrow="Registro de trajetória"
+        headingId="experience-title"
         title={
           <>
             Experiência construída
@@ -30,7 +31,7 @@ export function ExperienceSection() {
         }
       />
 
-      <div className="experience-list reveal" id="experience-title">
+      <div className="experience-list reveal">
         {experiences.map((experience, index) => (
           <ExperienceItem
             key={`${experience.company}-${experience.period}`}

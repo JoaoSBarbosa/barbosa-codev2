@@ -39,7 +39,8 @@ export function ProjectPreview({ project }: ProjectPreviewProps) {
             alt={imageAlt || `Arquitetura do projeto ${name}`}
             width={1495}
             height={577}
-            unoptimized
+            sizes="(max-width: 768px) 100vw, 1100px"
+            loading="lazy"
             className="diagram-image"
           />
         </div>
@@ -73,7 +74,7 @@ export function ProjectPreview({ project }: ProjectPreviewProps) {
               alt={imageAlt || `Identidade visual do ${name}`}
               width={340}
               height={340}
-              unoptimized
+              loading="lazy"
               className="brand-image"
             />
             <div className="brand-card-footer">
@@ -111,10 +112,9 @@ export function ProjectPreview({ project }: ProjectPreviewProps) {
             src={image}
             alt={imageAlt || `Captura de tela em alta resolução do projeto ${name}`}
             fill
-            sizes="(max-width: 768px) 100vw, 1200px"
-            unoptimized
+            sizes="(max-width: 768px) 100vw, 1100px"
+            loading="lazy"
             className="browser-screenshot-scroll"
-            priority={project.number === "01"}
           />
           <div className="browser-overlay" aria-hidden="true" />
           <div className="scroll-hint-pill" aria-hidden="true">

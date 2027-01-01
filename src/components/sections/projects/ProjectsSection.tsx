@@ -18,6 +18,7 @@ export function ProjectsSection() {
       <SectionIntro
         index="03"
         eyebrow="Selected systems"
+        headingId="projects-title"
         title={
           <>
             Projetos feitos para
@@ -27,7 +28,7 @@ export function ProjectsSection() {
         }
       />
 
-      <p className="projects-intro reveal" id="projects-title">
+      <p className="projects-intro reveal">
         Uma seleção de aplicações públicas. Cada projeto combina decisões de
         produto, interface e implementação com código limpo.
       </p>
