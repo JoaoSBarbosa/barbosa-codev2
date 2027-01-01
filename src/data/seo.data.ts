@@ -1,11 +1,13 @@
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://joaobarbosadev.vercel.app").replace(/\/$/, "");
+
 export const siteConfig = {
   name: "João Barbosa",
   title: "João Barbosa — Desenvolvedor Full Stack | Java, .NET, React & Next.js",
-  shortTitle: "João Barbosa / Full Stack",
+  shortTitle: "João Barbosa Dev",
   description:
-    "Portfólio de João Barbosa, desenvolvedor Full Stack com mais de 4 anos de experiência construindo sistemas corporativos, microsserviços resilientes em Java e C# .NET e interfaces web modernas de alta performance com React e Next.js.",
-  url: "https://barbosacode.com.br",
-  ogImage: "https://barbosacode.com.br/assets/img/og-image.png",
+    "Portfólio de João Barbosa (João Barbosa Dev), desenvolvedor Full Stack Pleno com mais de 4 anos de experiência em Java, Spring Boot, C# .NET, microsserviços, React, Next.js e TypeScript.",
+  url: SITE_URL,
+  ogImage: `${SITE_URL}/assets/img/og-image.png`,
   author: {
     name: "João Barbosa",
     role: "Desenvolvedor Full Stack Pleno",
@@ -16,6 +18,7 @@ export const siteConfig = {
   },
   keywords: [
     "João Barbosa",
+    "João Barbosa Dev",
     "Desenvolvedor Full Stack",
     "Engenheiro de Software",
     "Java",
@@ -42,6 +45,7 @@ export function generatePersonJsonLd() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: siteConfig.author.name,
+    alternateName: ["João Barbosa Dev", "JoaoSBarbosa"],
     jobTitle: siteConfig.author.role,
     url: siteConfig.url,
     image: siteConfig.ogImage,
@@ -77,7 +81,8 @@ export function generateWebSiteJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: siteConfig.name,
+    name: siteConfig.shortTitle,
+    alternateName: siteConfig.name,
     url: siteConfig.url,
     description: siteConfig.description,
     author: {
@@ -87,4 +92,3 @@ export function generateWebSiteJsonLd() {
     inLanguage: "pt-BR",
   };
 }
-
