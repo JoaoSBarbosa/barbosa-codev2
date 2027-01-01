@@ -50,7 +50,7 @@ export function ContactForm() {
     <form className="contact-form reveal" onSubmit={handleSubmit} noValidate>
       <div className="contact-form-header">
         <span>MENSAGEM DIRETA</span>
-        <span>SEM EXPOR E-MAIL PÚBLICO</span>
+        <span>RESPONDO EM BREVE</span>
       </div>
 
       {/* Campo honeypot invisível para bloquear spam bots */}

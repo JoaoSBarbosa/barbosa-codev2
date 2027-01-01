@@ -22,9 +22,9 @@ export function ContactSection() {
       </h2>
 
       <p className="contact-copy reveal">
-        Envie uma mensagem direta pelo formulário abaixo ou conecte-se pelo
-        LinkedIn e GitHub. Seu contato chega direto para mim, sem expor meu
-        e-mail a spam.
+        Para oportunidades técnicas, projetos ou conversas sobre arquitetura e
+        produto, envie uma mensagem abaixo ou conecte-se pelo LinkedIn e
+        GitHub.
       </p>
 
       <div className="contact-grid">
